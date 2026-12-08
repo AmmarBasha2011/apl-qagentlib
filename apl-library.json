@@ -1,0 +1,20 @@
+{
+  "name": "qagentlib",
+  "package": "QAgentLib",
+  "version": "1.0.0",
+  "title": "مكتبة qagentlib — مكتبة QAgentLib للغة APL للغة APL",
+  "description": "مكتبة QAgentLib للغة APL. كلمات عربية للغة APL تلف حزمة QAgentLib.",
+  "entry": "qagentlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "QAgentLib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qagentlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qagentlib"
+}
